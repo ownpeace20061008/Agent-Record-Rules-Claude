@@ -1,7 +1,7 @@
 ---
 name: agent-record-rules-public
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
 description: Save once, share anywhere. When the user says save, any agent writes one numbered Markdown record (ID card with project, topic letter and source agent; full text kept) and keeps the files mergeable with any other agent. It writes record files in the user's folder only when the user says save, and asks before any other lasting change. Use when the user says save, record or file this, or asks to find or list something recorded.
 ---
 
@@ -142,3 +142,6 @@ Do not convert old IDs to the new format on your own; ask the user first.
 - 2026-12-09: Checks for agent-record-rules before saving and steps aside when it is in use (asks before removing this copy); keeps the name agent-record-rules-public when saved
 - 2026-12-11: Rebuilding the master table also asks the user first
 - 2026-12-11: Reworded the file name, update and export lines for the plugin directory check
+- 2026-12-11: Added copyright line at the end
+
+Copyright (c) 2026 Michael Jian. MIT License. Original: github.com/ownpeace20061008/Agent-Record-Rules-Claude
