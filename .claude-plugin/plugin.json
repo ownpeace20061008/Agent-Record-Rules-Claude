@@ -1,0 +1,13 @@
+{
+  "name": "agent-record-rules-claude",
+  "version": "1.0.1",
+  "description": "Save once, share anywhere. Say save and any agent writes one numbered Markdown record with the full text kept, mergeable with any other agent. No database, no install.",
+  "author": {
+    "name": "Michael Jian"
+  },
+  "homepage": "https://github.com/matica0902/Agent-Record-Rules-Claude",
+  "repository": "https://github.com/matica0902/Agent-Record-Rules-Claude",
+  "privacyPolicyUrl": "https://github.com/matica0902/Agent-Record-Rules-Claude#privacy",
+  "license": "MIT",
+  "keywords": ["records", "notes", "markdown", "cross-agent", "no-database"]
+}
