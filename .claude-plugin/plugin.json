@@ -1,7 +1,7 @@
 {
   "name": "agent-record-rules-claude",
-  "version": "1.0.1",
-  "description": "Save once, share anywhere. Say save and any agent writes one numbered Markdown record with the full text kept, mergeable with any other agent. No database, no install.",
+  "version": "1.0.2",
+  "description": "Save once, share anywhere. Say save and any agent writes one numbered Markdown record with the full text kept, mergeable with any other agent. No database.",
   "author": {
     "name": "Michael Jian"
   },
